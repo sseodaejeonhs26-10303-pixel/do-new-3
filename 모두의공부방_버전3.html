@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4263eb">
+  <meta name="description" content="누구에게나 열린 모두의 공부방. 무료 학습 자료를 찾고, 문제를 풀고, 나만의 공부를 이어가세요.">
+  <title>모두의 공부방 · 버전 3</title>
+<style>
+:root{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#202b45;background:#f8faff;font-synthesis:none;line-height:1.6;--blue:#4263eb;--muted:#69748b;--border:#e5eaf3}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #829bff;outline-offset:3px}a{color:inherit;text-decoration:none}button{border:0}button:disabled{cursor:default}button[hidden],[hidden]{display:none!important}.header{max-width:1200px;padding:26px 32px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.2rem;font-weight:800;display:flex;gap:10px;align-items:center;white-space:nowrap}.brand-icon{display:grid;place-items:center;background:var(--blue);color:white;border-radius:10px;width:35px;height:35px;font-size:1.5rem}nav{display:flex;gap:6px}.nav-button{background:transparent;padding:10px 15px;border-radius:9px;color:var(--muted);font-size:.9rem;font-weight:700}.nav-button.active{background:#eaf0ff;color:var(--blue)}#saved-count{font-size:.8rem;background:#dce5ff;padding:1px 6px;border-radius:5px;margin-left:3px;color:#3557cf}main{max-width:1136px;margin:12px auto 0;padding:0 0 24px}.hero{position:relative;overflow:hidden;background:#eaf0ff;border:1px solid #e0e8ff;border-radius:24px;min-height:358px;padding:48px 52px;display:flex;justify-content:space-between;align-items:center}.eyebrow{font-size:.85rem;color:#4263d0;font-weight:700;letter-spacing:.03em}h1{font-size:2.6rem;line-height:1.35;letter-spacing:-.065em;margin:14px 0 16px;font-weight:800}.hero p{color:#62708e;margin:0 0 23px;font-size:.95rem}.hero-link{display:inline-block;background:#fff;color:#3758d2;border:1px solid #d6e0fc;border-radius:9px;padding:10px 18px;font-weight:700;font-size:.9rem}.hero-art{position:relative;width:340px;height:270px;flex-shrink:0}.art-circle{position:absolute;width:275px;height:275px;border-radius:50%;background:#dce5ff;left:15px;top:5px}.note{position:absolute;top:13px;left:42px;z-index:2;transform:rotate(-6deg);background:#fff;padding:25px 23px 17px;width:245px;border-radius:12px;box-shadow:0 14px 28px #4862a919;border:1px solid #dbe4ff}.note-label{font-size:.7rem;color:#8a99b7;letter-spacing:.13em}.note strong{display:block;font-size:1.25rem;margin:7px 0 14px;letter-spacing:-.04em}.note-line{display:block;color:#6a7894;font-size:.8rem;padding:7px 0;border-bottom:1px solid #edf0f7}.note-bottom{display:flex;justify-content:space-between;align-items:center;color:#8191b4;font-size:.65rem;margin-top:15px}.note-bottom>span:last-child{color:var(--blue);font-size:1.5rem}.book{position:absolute;width:155px;height:24px;border-radius:4px 8px 8px 4px;bottom:2px;right:25px;transform:rotate(7deg);border-left:12px solid #92a6f6;background:linear-gradient(#fff 20%,#e1e7f8 25%,#fff 30%,#fff 70%,#c6d3fd 75%);box-shadow:0 6px 10px #4965b916}.book-two{bottom:-18px;right:9px;width:180px;border-color:#5979df;background:#8da5ed;transform:rotate(1deg)}.spark{position:absolute;color:#7690e6;font-size:2rem}.spark-one{top:5px;right:7px}.spark-two{left:1px;bottom:22px}.workspace{padding:43px 0 0}.section-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:0 0 22px}.section-kicker{font-size:.8rem;color:var(--muted)}h2{font-size:1.45rem;letter-spacing:-.055em;margin:4px 0 0}.free-label{font-size:.8rem;color:#427c69;background:#eaf5ef;border-radius:20px;padding:6px 12px;white-space:nowrap}.filters{background:white;border:1px solid var(--border);padding:24px 28px;border-radius:16px}.filter-row{display:flex;align-items:center;gap:26px;margin-bottom:16px}.filter-label{color:#69748b;font-size:.9rem;min-width:30px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#f4f6fa;color:#657089;border:1px solid transparent;border-radius:8px;font-size:.875rem;padding:7px 17px}.chip.active{background:#ecf0ff;color:#3a5ad1;border-color:#cbd6ff;font-weight:700}.search-row{display:flex;gap:10px;padding-top:7px}.search-row input{width:100%;min-width:0;padding:12px 16px;border:1px solid #e2e7f1;border-radius:9px;background:#f9faff;font-size:.9rem}.search-row input::placeholder{color:#8992a5}.search-row select{appearance:none;border:1px solid #e2e7f1;border-radius:9px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2369748b' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;padding:10px 36px 10px 12px;color:#526078;font-size:.85rem}.primary{background:var(--blue);color:white;padding:11px 23px;white-space:nowrap;border-radius:9px;font-size:.9rem;font-weight:700}.primary:hover{background:#3453ce}.primary:disabled{background:#a4b2e3}.results-heading{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 15px}.results-heading p{color:#68758e;font-size:.875rem;margin:0}.results-heading strong{color:var(--blue)}.text-button{color:#6e7c95;font-size:.8rem;background:transparent;padding:6px}.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.resource-card{border:1px solid var(--border);background:white;border-radius:14px;padding:23px;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}.resource-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px #304e8c0a}.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.type-label{border-radius:6px;padding:3px 8px;background:#eef1ff;color:#5a68b3;font-size:.75rem}.type-label.external{background:#eaf7f1;color:#3d856c}.save-button{background:none;color:#8a96ad;font-size:.8rem;padding:4px 6px;border-radius:5px}.save-button[aria-pressed=true]{color:var(--blue);background:#edf1ff}.resource-card h3{font-size:1.05rem;letter-spacing:-.035em;margin:0 0 8px}.resource-card .description{font-size:.85rem;color:#788298;line-height:1.7;margin:0 0 18px;flex:1}.tags{display:flex;gap:6px;margin-bottom:15px;flex-wrap:wrap}.tag{font-size:.75rem;color:#67758e;background:#f5f7fb;padding:2px 7px;border-radius:5px}.source{font-size:.75rem;color:#6e7f97;border-top:1px solid #edf0f6;padding-top:14px;margin:0 0 12px}.card-action{background:#f1f4ff;color:#4263cb;text-align:center;border-radius:8px;font-size:.85rem;font-weight:700;padding:9px}.card-action:hover{background:#e4ebff}.study-tip{margin-top:36px;border:1px solid #e0e8f9;border-radius:13px;background:#f0f5ff;padding:22px 27px;display:flex;align-items:center;gap:19px}.tip-icon{font-size:1.8rem;color:#7890da}.study-tip strong{font-size:.9rem}.study-tip p{font-size:.8rem;color:#7a86a0;margin:4px 0 0}footer{max-width:1136px;margin:4px auto 0;padding:26px 0 34px;border-top:1px solid var(--border);color:#8c96ab;font-size:.8rem}.footer-brand{color:#69748b;font-weight:700}footer p{margin:5px 0 12px}footer small{font-size:.75rem}.empty{text-align:center;padding:50px 20px;background:white;border:1px dashed #d5deed;border-radius:14px;color:#77859d}.empty>span{font-size:2.5rem;color:#99abdf}.empty h3{color:#384968;font-size:1.1rem}.empty p{font-size:.9rem}.empty .primary{margin-top:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}.stat{background:white;border:1px solid var(--border);padding:22px;border-radius:12px}.stat span{color:#78849a;font-size:.875rem}.stat strong{display:block;font-size:1.8rem;color:#4263cf;margin-top:6px}.history-row{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid var(--border);padding:18px 23px;background:white;border-radius:12px;margin-bottom:12px}.history-row h3{margin:0;font-size:1rem}.history-row p{margin:4px 0 0;font-size:.8rem;color:#78859a}.result-badge{padding:5px 12px;border-radius:6px;font-size:.8rem;font-weight:700;white-space:nowrap}.correct{color:#237154;background:#e9f7ee}.incorrect{color:#ae543c;background:#fff0ea}dialog{border:0;border-radius:18px;padding:29px;max-width:540px;width:calc(100% - 32px);color:#25334f;box-shadow:0 25px 80px #10244e33}dialog::backdrop{background:#13244475;backdrop-filter:blur(3px)}.dialog-header{display:flex;align-items:center;justify-content:space-between}.icon-button{background:#f2f5fb;color:#71809a;border-radius:50%;width:32px;height:32px}.muted{color:#7a86a0;font-size:.8rem;margin:17px 0 7px}dialog h2{font-size:1.2rem;line-height:1.7;margin-bottom:20px;letter-spacing:-.03em}fieldset{margin:0 0 18px;padding:0;border:0}.option{display:flex;align-items:center;gap:12px;border:1px solid #dfe5f1;padding:12px 14px;border-radius:9px;margin-bottom:9px;cursor:pointer;font-size:.95rem}.option:has(input:checked){border-color:#8299ef;background:#f0f4ff}.option input{accent-color:var(--blue);width:17px;height:17px}#check-answer{width:100%}.answer-result{padding:17px;border-radius:10px;margin-top:20px;font-size:.9rem}.answer-result strong{display:block;margin-bottom:7px}.answer-result p{margin:5px 0}.quiz-source{font-size:.75rem;color:#8490a6;margin-bottom:0;margin-top:20px}.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:#263958;color:white;padding:13px 23px;border-radius:10px;box-shadow:0 5px 20px #182f5033;font-size:.9rem;z-index:5;max-width:calc(100% - 32px);text-align:center}.notice{font-size:.85rem;background:#fff3df;color:#825600;padding:12px 16px;border-radius:9px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:1200px){main,footer{margin-left:32px;margin-right:32px}}@media(max-width:800px){.header{padding:20px 24px;flex-wrap:wrap}.header nav{width:100%;justify-content:space-between}.nav-button{flex:1;padding:10px 8px}main,footer{margin-left:24px;margin-right:24px}.hero{padding:35px;min-height:300px}.hero-art{width:260px;transform:scale(.8);transform-origin:right center;margin-left:-30px}h1{font-size:2.1rem}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-heading{align-items:flex-end}.free-label{font-size:.75rem}.filters{padding:22px}}@media(max-width:560px){.header{padding:17px 16px;gap:13px}.brand{font-size:1.1rem}main,footer{margin-left:16px;margin-right:16px}main{margin-top:0}.hero{padding:29px 25px;min-height:280px;border-radius:17px}.hero-art{display:none}h1{font-size:2.1rem}.hero p{font-size:.875rem}.workspace{padding-top:29px}.section-heading{gap:8px}.section-heading h2{font-size:1.25rem}.free-label{font-size:.7rem;padding:5px 8px}.filters{padding:18px 16px}.filter-row{align-items:flex-start;gap:12px}.filter-label{padding-top:6px}.chip{padding:6px 12px;font-size:.8rem}.chips{gap:6px}.search-row{flex-wrap:wrap;gap:8px}.search-row input{flex-basis:100%}.search-row select{flex:1}.search-row .primary{padding:10px 26px}.resource-grid{grid-template-columns:1fr}.resource-card{padding:21px}.study-tip{padding:19px 17px;gap:12px}.stats{gap:8px}.stat{padding:15px 10px}.stat strong{font-size:1.4rem}.stat span{font-size:.75rem}.history-row{padding:17px 15px}.history-row h3{font-size:.9rem}dialog{padding:23px}.section-kicker{font-size:.75rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.math-filters{border-top:1px solid var(--border);padding:17px 0 8px;margin-top:6px}.math-selects{display:flex;gap:18px;flex-wrap:wrap}.math-selects label{display:flex;align-items:center;gap:12px;font-size:.875rem;color:#69748b}.math-selects select{font:inherit;border:1px solid #dce3f1;border-radius:8px;background:white;color:#3b4e72;padding:9px 32px 9px 12px;max-width:100%;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2369748b' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center}.curriculum-note{font-size:.75rem;color:#7c88a0;margin:12px 0 0}.curriculum-note a{text-decoration:underline;text-underline-offset:3px}.unit-label{font-size:.75rem;color:#526fbd;font-weight:700;margin:0 0 7px}@media(max-width:560px){.math-selects{gap:10px}.math-selects label{width:100%}.math-selects select{flex:1;min-width:0}}
+.challenge-section{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:20px;padding:24px 28px;border:1px solid #dcd9fb;border-radius:14px;background:#f0efff}
+.challenge-kicker{color:#6652bb;font-size:.8rem;font-weight:700}
+.challenge-section h3{font-size:1.05rem;margin:6px 0 8px;letter-spacing:-.035em}
+.challenge-section p{font-size:.85rem;color:#6b7090;margin:0;line-height:1.8}
+.challenge-actions{display:flex;flex-direction:column;align-items:center;gap:12px;flex-shrink:0}
+.challenge-actions a{font-size:.8rem;color:#62559a;text-decoration:underline;text-underline-offset:3px}
+.type-label.exam-type{background:#f0ebff;color:#7355b5}
+.tag.difficulty-hard{background:#fff0ea;color:#ad492a;font-weight:700}
+.tag.difficulty-advanced{background:#f0ebff;color:#7355b5;font-weight:700}
+dialog{max-height:calc(100dvh - 32px);overflow-y:auto}
+.solution-steps{padding-left:1.5em;line-height:1.9}
+.solution-steps li{margin:12px 0}
+.solution-pitfall{border-top:1px solid currentColor;padding-top:13px;margin-top:17px!important}
+.solution-pitfall b{display:block;margin-bottom:5px}
+@media(max-width:660px){.challenge-section{padding:21px;flex-direction:column;align-items:stretch;gap:18px}.challenge-actions{align-items:stretch}.challenge-actions a{text-align:center}}
+#quiz-dialog{max-width:1080px;padding:28px}
+.quiz-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:28px;margin-top:10px;align-items:start}
+.quiz-question{min-width:0}
+.digital-pen{min-width:0;position:sticky;top:0;background:#f5f7fc;border:1px solid #e1e7f2;border-radius:13px;padding:17px;margin-top:12px}
+.ink-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:13px}
+.ink-heading h3{font-size:1rem;margin:0;letter-spacing:-.03em}
+.ink-heading>span{font-size:.75rem;color:#72809a;white-space:nowrap}
+.ink-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:13px}
+.ink-tool-group{display:flex;gap:5px}
+.ink-toolbar button{background:white;border:1px solid #dbe2f0;border-radius:7px;padding:7px 9px;color:#566681;font-size:.8rem;min-height:36px}
+.ink-toolbar button[aria-pressed=true]{border-color:#a5b7f7;background:#e8edff;color:#3555bc;font-weight:700}
+.ink-toolbar button:hover:enabled{border-color:#9eb0ed}
+.ink-toolbar button:disabled{opacity:.45}
+.ink-toolbar label{display:flex;gap:6px;align-items:center;font-size:.8rem;color:#65748e}
+.ink-toolbar input[type=color]{width:34px;height:34px;border:1px solid #dbe2f0;background:white;border-radius:7px;padding:3px;cursor:pointer}
+.ink-toolbar select{font:inherit;color:#53627e;background:white;border:1px solid #dbe2f0;border-radius:7px;padding:7px 9px;min-height:36px}
+#ink-canvas{display:block;width:100%;height:auto;aspect-ratio:5/4;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;background-color:white;background-image:linear-gradient(#eaf0f9 1px,transparent 1px),linear-gradient(90deg,#eaf0f9 1px,transparent 1px);background-size:24px 24px;border:1px solid #d9e2f1;border-radius:8px}
+#ink-canvas[data-tool=eraser]{cursor:cell}
+.ink-help{font-size:.75rem;line-height:1.7;color:#75829b;margin:12px 0 7px}
+.ink-status{font-size:.75rem;line-height:1.7;color:#4e69ad;margin:0;min-height:1.7em}
+@media(max-width:800px){#quiz-dialog{max-width:620px;padding:22px}.quiz-layout{grid-template-columns:1fr;gap:12px}.digital-pen{position:static;margin-top:8px}}
+@media(max-width:420px){#quiz-dialog{padding:18px}.digital-pen{padding:13px}.ink-heading{align-items:flex-start;flex-direction:column;gap:3px}.ink-toolbar{gap:8px}.ink-toolbar button{padding:8px}}
+.open-pen{position:fixed;right:24px;bottom:24px;z-index:4;display:flex;align-items:center;gap:9px;background:#355ee8;color:#fff;border:2px solid #fff;border-radius:999px;padding:14px 23px;font-size:1rem;font-weight:700;box-shadow:0 5px 20px #2948ad40}
+.open-pen>span{font-size:1.5rem;line-height:1}
+.open-pen:hover{background:#284bc8}
+@media(max-width:560px){.open-pen{right:14px;bottom:16px;padding:12px 18px}footer{padding-bottom:95px}.toast{bottom:85px}}
+
+</style>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="모두의 공부방 홈"><span class="brand-icon" aria-hidden="true">▤</span> 모두의 공부방</a>
+    <nav aria-label="주요 메뉴">
+      <button class="nav-button active" data-view="all" aria-pressed="true">자료 찾기</button>
+      <button class="nav-button" data-view="saved" aria-pressed="false">내 공부방 <span id="saved-count">0</span></button>
+      <button class="nav-button" data-view="history" aria-pressed="false">공부 기록</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content"><span class="eyebrow">버전 3 · 기본 + 심화·고난도 · 풀이 노트</span><h1 id="hero-title">배우고 싶은 마음에<br>부담이 없도록.</h1><p>무료 학습 자료를 찾고, 한 문제씩 풀어보세요.<br>여러분의 오늘 공부를 함께할게요.</p><a class="hero-link" href="#study">오늘의 공부 시작하기</a></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-circle"></div><div class="note"><span class="note-label">TODAY'S STUDY</span><strong>어제보다 한 걸음</strong><span class="note-line">✓ &nbsp; 나에게 맞는 자료 찾기</span><span class="note-line">✓ &nbsp; 차근차근 문제 풀기</span><span class="note-line">○ &nbsp; 오늘의 공부 쌓기</span><div class="note-bottom"><span>작은 시작, 새로운 가능성</span><span>✦</span></div></div><div class="book book-one"></div><div class="book book-two"></div><span class="spark spark-one">✦</span><span class="spark spark-two">✧</span></div>
+    </section>
+    <section class="workspace" id="study" aria-labelledby="section-title">
+      <div class="section-heading"><div><span class="section-kicker" id="section-kicker">나의 속도로, 차근차근</span><h2 id="section-title" tabindex="-1">어떤 공부를 해볼까요?</h2></div><span class="free-label">모든 자료는 무료예요</span></div>
+      <div id="study-filters" class="filters">
+        <div class="filter-row"><span class="filter-label" id="grade-label">학년</span><div class="chips" role="group" aria-labelledby="grade-label" id="grade-filters"></div></div>
+        <div class="filter-row"><span class="filter-label" id="subject-label">과목</span><div class="chips" role="group" aria-labelledby="subject-label" id="subject-filters"></div></div>
+        <div id="math-filters" class="math-filters"><div class="math-selects"><label for="course">교과 <select id="course"><option value="전체">공통수학 1·2 전체</option><option value="공통수학1">공통수학1</option><option value="공통수학2">공통수학2</option></select></label><label for="chapter">단원 <select id="chapter"><option value="전체">모든 단원</option></select></label></div><p class="curriculum-note">2022 개정 교육과정 단원 순서 · <a href="https://wdown.ebsi.co.kr/LMS/lmsx/EBS_Min_Achievement_Online_Guide_Common.pdf" target="_blank" rel="noopener noreferrer">단원 구성 참고: EBS 안내자료 (PDF, 새 탭)</a></p></div>
+        <form class="search-row" id="search-form" role="search"><label class="sr-only" for="search">단원 또는 자료 검색</label><input id="search" type="search" placeholder="어떤 단원을 찾고 있나요? 예: 방정식, 미분, 영어" autocomplete="off"><label class="sr-only" for="difficulty">난이도</label><select id="difficulty"><option value="all">모든 난이도</option><option value="기초">기초</option><option value="보통">보통</option><option value="심화">심화</option><option value="고난도">고난도</option></select><button type="submit" class="primary">검색</button></form>
+      </div>
+      <aside id="challenge-section" class="challenge-section"><div><span class="challenge-kicker">고1 수학 · 실전 도전</span><h3>개념을 넘어, 모의고사형 문제까지</h3><p>7개 대단원별 심화 7문제 · 고난도 7문제와 단계별 해설.<br>모두 직접 만든 5지선다 문제이며, 실제 기출은 EBSi에서 확인하세요.</p></div><div class="challenge-actions"><button id="show-hard" type="button" class="primary">고난도 7문제 보기</button><a href="https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100" target="_blank" rel="noopener noreferrer">EBSi 고1 실제 기출 (새 탭)</a></div></aside>
+      <p id="storage-warning" class="notice" hidden>브라우저 저장 공간을 사용할 수 없어 저장과 기록이 새로고침하면 사라질 수 있어요.</p>
+      <div id="history-summary" class="stats" hidden></div>
+      <div class="results-heading"><p id="result-count" role="status" aria-live="polite"></p><button class="text-button" id="reset-filters">선택 초기화</button></div>
+      <div class="resource-grid" id="resources"></div>
+      <div class="empty" id="empty" hidden><span aria-hidden="true">▤</span><h3 id="empty-title"></h3><p id="empty-description"></p><button id="empty-action" class="primary">전체 자료 보기</button></div>
+      <div id="history-list" class="history-list" hidden></div>
+    </section>
+    <aside class="study-tip"><span class="tip-icon" aria-hidden="true">✦</span><div><strong>오늘 한 문제도, 충분히 좋은 시작이에요.</strong><p>마음에 드는 자료는 내 공부방에 담아두고 언제든 이어서 공부하세요.</p></div></aside>
+  </main>
+  <footer><span class="footer-brand">모두의 공부방</span><p>배움의 기회가 모두에게 닿도록.</p><small>저장한 자료와 공부 기록은 현재 브라우저에 보관됩니다.<br>문제는 직접 작성한 학습용 예제이며, 외부 자료는 원래 사이트에서 이용합니다.</small></footer>
+  <dialog id="quiz-dialog" aria-labelledby="quiz-title">
+    <div class="dialog-header"><span class="eyebrow">한 문제씩, 차근차근</span><button id="close-dialog" class="icon-button" aria-label="문제 닫기">✕</button></div>
+    <div class="quiz-layout">
+      <div class="quiz-question"><p id="quiz-meta" class="muted"></p><h2 id="quiz-title"></h2><form id="quiz-form"><fieldset id="quiz-options"><legend class="sr-only">정답을 선택하세요</legend></fieldset><button class="primary" type="submit" id="check-answer">정답 확인하기</button></form><div id="answer-result" class="answer-result" role="status" hidden></div><p id="quiz-source" class="quiz-source">출처: 모두의 공부방 · 직접 작성 예제</p></div>
+      <section id="digital-pen" class="digital-pen" aria-labelledby="ink-title">
+        <div class="ink-heading"><h3 id="ink-title">직접 써보는 풀이 노트</h3><span>문제별 자동 저장</span></div>
+        <div class="ink-toolbar" role="toolbar" aria-label="풀이 필기 도구">
+          <div class="ink-tool-group"><button type="button" data-ink-tool="pen" aria-pressed="true">펜</button><button type="button" data-ink-tool="eraser" aria-pressed="false">지우개</button></div>
+          <label class="ink-color-label">색 <input type="color" data-ink-color value="#355ee8" aria-label="펜 색상"></label>
+          <label class="ink-size-label">굵기 <select data-ink-size aria-label="펜 굵기"><option value="2">가는 선</option><option value="3" selected>보통</option><option value="6">굵은 선</option></select></label>
+          <div class="ink-tool-group"><button type="button" data-ink-undo disabled title="Ctrl+Z">되돌리기</button><button type="button" data-ink-redo disabled title="Ctrl+Shift+Z">다시 하기</button><button type="button" data-ink-clear disabled>전체 지우기</button></div>
+        </div>
+        <canvas id="ink-canvas" width="1000" height="800" tabindex="0" aria-label="풀이 필기장. 마우스, 터치 또는 디지털 펜으로 풀이를 적으세요. 키보드로 답은 왼쪽 보기에서 선택할 수 있습니다.">이 브라우저에서는 필기장을 표시할 수 없어요. 보기를 선택해 문제를 풀 수 있습니다.</canvas>
+        <p class="ink-help">마우스를 누른 채 움직이거나, 손가락·디지털 펜으로 써보세요. 필기는 채점되지 않으며 정답은 보기에서 선택해요.</p>
+        <p class="ink-status" data-ink-status role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </dialog>
+  <button id="open-pen" class="open-pen" type="button" aria-haspopup="dialog" aria-controls="quiz-dialog" title="문제와 펜 필기장 열기"><span aria-hidden="true">✎</span> 펜 열기</button>
+  <div id="toast" class="toast" role="status" hidden></div>
+<script>
+const advancedHigh1Math = [{"id": "new-poly-a", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "다항식", "unit": "다항식", "difficulty": "심화", "title": "두 인수로 계수 찾기", "description": "공통수학1 · 다항식의 심화 문제를 단계별로 풀어보세요.", "question": "다항식 P(x) = x³ + ax² + bx + 2가 x − 1과 x + 2로 모두 나누어떨어진다. P(3)의 값은?", "options": ["14", "16", "18", "20", "22"], "answer": 3, "explanation": "따라서 P(3) = 27 − 9 + 2 = 20입니다.", "steps": ["P(1) = 0이므로 a + b = −3입니다.", "P(−2) = 0이므로 2a − b = 3입니다.", "연립하면 a = 0, b = −3입니다.", "따라서 P(3) = 27 − 9 + 2 = 20입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-eq-a", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "방정식과 부등식", "unit": "방정식과 부등식", "difficulty": "심화", "title": "두 근의 위치와 매개변수", "description": "공통수학1 · 방정식과 부등식의 심화 문제를 단계별로 풀어보세요.", "question": "이차방정식 x² − 2ax + a + 2 = 0이 서로 다른 두 실근을 갖고, 두 근이 모두 1보다 크도록 하는 실수 a의 범위는?", "options": ["a < −1", "−1 < a < 2", "1 < a < 3", "2 < a < 3", "a > 3"], "answer": 3, "explanation": "세 조건을 동시에 만족하는 범위는 2 < a < 3입니다.", "steps": ["t = x − 1로 놓으면 t² + (2 − 2a)t + 3 − a = 0입니다.", "서로 다른 두 양의 근을 가지려면 판별식이 양수, 근의 합과 곱도 양수여야 합니다.", "각각 (a − 2)(a + 1) > 0, a > 1, a < 3입니다.", "세 조건을 동시에 만족하는 범위는 2 < a < 3입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-count-a", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "경우의 수", "unit": "경우의 수", "difficulty": "심화", "title": "이웃하지 않게 자리 고르기", "description": "공통수학1 · 경우의 수의 심화 문제를 단계별로 풀어보세요.", "question": "일렬로 놓인 8개의 의자 중 서로 이웃한 의자가 없도록 3개를 고르는 경우의 수는?", "options": ["10", "15", "20", "28", "56"], "answer": 2, "explanation": "따라서 ₆C₃ = 20가지입니다.", "steps": ["선택한 의자의 번호를 a < b < c라 하면 b ≥ a + 2, c ≥ b + 2입니다.", "a, b − 1, c − 2는 1부터 6까지에서 서로 다른 3개를 고르는 것과 대응합니다.", "따라서 ₆C₃ = 20가지입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-matrix-a", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "행렬", "unit": "행렬", "difficulty": "심화", "title": "행렬 거듭제곱의 규칙", "description": "공통수학1 · 행렬의 심화 문제를 단계별로 풀어보세요.", "question": "A = [[1, 1], [0, 1]]일 때 A⁸의 (1, 2) 성분은? (안쪽 괄호는 각 행이다.)", "options": ["4", "6", "8", "16", "64"], "answer": 2, "explanation": "따라서 A⁸ = [[1, 8], [0, 1]]이며 (1, 2) 성분은 8입니다.", "steps": ["A² = [[1, 2], [0, 1]], A³ = [[1, 3], [0, 1]]입니다.", "[[1, n], [0, 1]]에 A를 곱하면 [[1, n + 1], [0, 1]]이 됩니다.", "따라서 A⁸ = [[1, 8], [0, 1]]이며 (1, 2) 성분은 8입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-geo-a", "grade": "고1", "subject": "수학", "course": "공통수학2", "chapter": "도형의 방정식", "unit": "도형의 방정식", "difficulty": "심화", "title": "원과 직선이 만드는 현", "description": "공통수학2 · 도형의 방정식의 심화 문제를 단계별로 풀어보세요.", "question": "원 x² + y² = 10과 직선 x + y = 4의 두 교점을 A, B라 할 때 선분 AB의 길이는?", "options": ["√2", "2", "2√2", "4", "2√5"], "answer": 2, "explanation": "따라서 AB = 2√2입니다.", "steps": ["원의 반지름은 √10입니다.", "원점과 직선 x + y − 4 = 0 사이의 거리는 4/√2 = 2√2입니다.", "현의 절반의 길이는 √(10 − 8) = √2입니다.", "따라서 AB = 2√2입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-set-a", "grade": "고1", "subject": "수학", "course": "공통수학2", "chapter": "집합과 명제", "unit": "집합과 명제", "difficulty": "심화", "title": "교집합의 최소 크기", "description": "공통수학2 · 집합과 명제의 심화 문제를 단계별로 풀어보세요.", "question": "원소가 40개인 전체집합 U의 부분집합 A, B가 n(A) = 24, n(B) = 22를 만족한다. n(A ∩ B)의 최솟값은?", "options": ["0", "2", "4", "6", "8"], "answer": 3, "explanation": "합집합이 U가 되도록 두 집합을 잡으면 교집합의 원소 수가 6이 될 수 있으므로 최솟값은 6입니다.", "steps": ["n(A ∪ B) = n(A) + n(B) − n(A ∩ B)입니다.", "합집합의 원소 수는 40 이하이므로 46 − n(A ∩ B) ≤ 40입니다.", "합집합이 U가 되도록 두 집합을 잡으면 교집합의 원소 수가 6이 될 수 있으므로 최솟값은 6입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-func-a", "grade": "고1", "subject": "수학", "course": "공통수학2", "chapter": "함수와 그래프", "unit": "함수와 그래프", "difficulty": "심화", "title": "유리함수의 역함수 값", "description": "공통수학2 · 함수와 그래프의 심화 문제를 단계별로 풀어보세요.", "question": "함수 f(x) = (2x + 1)/(x − 1) (x ≠ 1)의 역함수를 f⁻¹이라 할 때 f⁻¹(5)의 값은?", "options": ["−2", "−1", "0", "1", "2"], "answer": 4, "explanation": "x = 2는 정의역에 속하므로 f⁻¹(5) = 2입니다.", "steps": ["f⁻¹(5)는 f(x) = 5를 만족하는 x입니다.", "2x + 1 = 5(x − 1)이므로 3x = 6입니다.", "x = 2는 정의역에 속하므로 f⁻¹(5) = 2입니다."], "style": "창작 모의고사형", "minutes": 5, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-poly-h", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "다항식", "unit": "다항식", "difficulty": "고난도", "title": "세 나머지 조건의 활용", "description": "공통수학1 · 다항식의 고난도 문제를 단계별로 풀어보세요.", "question": "최고차항의 계수가 1인 삼차다항식 P(x)가 P(1) = 2, P(2) = 4, P(3) = 6을 만족한다. P(4)의 값은?", "options": ["8", "10", "12", "14", "16"], "answer": 3, "explanation": "P(4) = Q(4) + 8 = 3 × 2 × 1 + 8 = 14입니다.", "steps": ["Q(x) = P(x) − 2x로 놓으면 Q(1) = Q(2) = Q(3) = 0입니다.", "Q도 최고차항의 계수가 1인 삼차다항식이므로 Q(x) = (x − 1)(x − 2)(x − 3)입니다.", "P(4) = Q(4) + 8 = 3 × 2 × 1 + 8 = 14입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-eq-h", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "방정식과 부등식", "unit": "방정식과 부등식", "difficulty": "고난도", "title": "절댓값 방정식의 근 개수", "description": "공통수학1 · 방정식과 부등식의 고난도 문제를 단계별로 풀어보세요.", "question": "방정식 |x² − 4x + 3| = k가 서로 다른 실근을 정확히 3개 갖도록 하는 실수 k의 값은?", "options": ["0", "1", "2", "3", "4"], "answer": 1, "explanation": "k = 1이면 x = 2 − √2, 2, 2 + √2의 세 실근을 가지므로 정답은 1입니다.", "steps": ["x² − 4x + 3 = (x − 2)² − 1입니다. k < 0이면 해가 없습니다.", "k = 0이면 실근은 1, 3의 두 개입니다. k > 0이면 (x − 2)² = 1 + k 또는 1 − k로 나눕니다.", "0 < k < 1이면 실근 4개, k > 1이면 실근 2개입니다.", "k = 1이면 x = 2 − √2, 2, 2 + √2의 세 실근을 가지므로 정답은 1입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-count-h", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "경우의 수", "unit": "경우의 수", "difficulty": "고난도", "title": "세 숫자를 떨어뜨려 배열하기", "description": "공통수학1 · 경우의 수의 고난도 문제를 단계별로 풀어보세요.", "question": "숫자 1, 2, 3, 4, 5, 6, 7을 한 번씩 사용해 일렬로 나열한다. 1, 2, 3 중 어느 두 숫자도 서로 이웃하지 않는 배열의 수는?", "options": ["720", "1080", "1200", "1440", "2160"], "answer": 3, "explanation": "따라서 전체 배열은 24 × 60 = 1440가지입니다.", "steps": ["먼저 4, 5, 6, 7을 배열하는 방법은 4! = 24가지입니다.", "그 배열의 양 끝과 사이에 생기는 5개의 빈칸 중 서로 다른 3칸을 고릅니다.", "고른 칸에 1, 2, 3을 배열하는 방법은 ₅C₃ × 3! = 60가지입니다.", "따라서 전체 배열은 24 × 60 = 1440가지입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-matrix-h", "grade": "고1", "subject": "수학", "course": "공통수학1", "chapter": "행렬", "unit": "행렬", "difficulty": "고난도", "title": "행렬 거듭제곱의 주기", "description": "공통수학1 · 행렬의 고난도 문제를 단계별로 풀어보세요.", "question": "A = [[0, −1], [1, −1]]일 때 A²⁰²⁶ + A²⁰²⁷의 (1, 2) 성분은?", "options": ["−2", "−1", "0", "1", "2"], "answer": 2, "explanation": "A + A² = −I이므로 (1, 2) 성분은 0입니다.", "steps": ["직접 곱하면 A² = [[−1, 1], [−1, 0]], A³ = I입니다.", "2026을 3으로 나눈 나머지는 1이고 2027의 나머지는 2이므로 합은 A + A²입니다.", "A + A² = −I이므로 (1, 2) 성분은 0입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-geo-h", "grade": "고1", "subject": "수학", "course": "공통수학2", "chapter": "도형의 방정식", "unit": "도형의 방정식", "difficulty": "고난도", "title": "한 점에서 그은 두 접선", "description": "공통수학2 · 도형의 방정식의 고난도 문제를 단계별로 풀어보세요.", "question": "점 P(5, 0)에서 원 x² + y² = 9에 그은 두 접선의 접점을 A, B라 한다. 선분 AB의 길이는?", "options": ["12/5", "18/5", "24/5", "6", "8"], "answer": 2, "explanation": "따라서 AB = 24/5입니다.", "steps": ["접점을 A(a, b)라 하면 OA와 PA가 수직이므로 (a, b)·(5 − a, −b) = 0입니다.", "a² + b² = 9와 함께 정리하면 5a = 9, 즉 a = 9/5입니다.", "b² = 9 − 81/25 = 144/25이므로 두 접점은 (9/5, ±12/5)입니다.", "따라서 AB = 24/5입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-set-h", "grade": "고1", "subject": "수학", "course": "공통수학2", "chapter": "집합과 명제", "unit": "집합과 명제", "difficulty": "고난도", "title": "두 집합 조건을 만족하는 부분집합", "description": "공통수학2 · 집합과 명제의 고난도 문제를 단계별로 풀어보세요.", "question": "U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3}, B = {3, 4}이다. U의 부분집합 X 중 X ∩ A ≠ ∅이고 X ∩ B = ∅인 집합의 개수는?", "options": ["8", "10", "12", "16", "24"], "answer": 2, "explanation": "따라서 3 × 2² = 12개입니다.", "steps": ["B의 원소 3, 4를 포함하면 안 되므로 X는 {1, 2, 5, 6}의 부분집합입니다.", "A와 교집합이 공집합이 아니려면 1, 2 중 적어도 하나를 포함해야 합니다.", "1, 2를 고르는 방법은 3가지, 5, 6의 포함 여부는 각각 2가지입니다.", "따라서 3 × 2² = 12개입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}, {"id": "new-func-h", "grade": "고1", "subject": "수학", "course": "공통수학2", "chapter": "함수와 그래프", "unit": "함수와 그래프", "difficulty": "고난도", "title": "합성 조건에서 함수값 구하기", "description": "공통수학2 · 함수와 그래프의 고난도 문제를 단계별로 풀어보세요.", "question": "실수 전체에서 정의된 함수 f가 모든 실수 x에 대하여 f(2x + 1) = x² − 2x + 3을 만족한다. f(x) = 6을 만족하는 모든 실수 x의 합은?", "options": ["0", "2", "4", "6", "8"], "answer": 3, "explanation": "모든 해는 −1, 7이므로 합은 6입니다.", "steps": ["t = 2x + 1로 놓으면 x = (t − 1)/2입니다.", "f(t) = (t − 1)²/4 − (t − 1) + 3 = (t² − 6t + 17)/4입니다.", "f(t) = 6은 t² − 6t − 7 = 0, 즉 (t − 7)(t + 1) = 0입니다.", "모든 해는 −1, 7이므로 합은 6입니다."], "style": "창작 모의고사형", "minutes": 8, "source": "모두의 공부방 · 새로 작성한 창작 문제"}];
+// 문제별 벡터 필기장. Pointer Events로 마우스·터치·디지털 펜을 함께 처리합니다.
+class StudyPen {
+  constructor(root) {
+    this.root = root;
+    this.canvas = root.querySelector('canvas');
+    this.context = this.canvas.getContext('2d');
+    this.status = root.querySelector('[data-ink-status]');
+    this.color = root.querySelector('[data-ink-color]');
+    this.size = root.querySelector('[data-ink-size]');
+    this.undoButton = root.querySelector('[data-ink-undo]');
+    this.redoButton = root.querySelector('[data-ink-redo]');
+    this.clearButton = root.querySelector('[data-ink-clear]');
+    this.toolButtons = [...root.querySelectorAll('[data-ink-tool]')];
+    this.tool = 'pen';
+    this.questionId = null;
+    this.strokes = [];
+    this.undoStack = [];
+    this.redoStack = [];
+    this.activeStroke = null;
+    this.pointerId = null;
+    this.notes = Object.create(null);
+    this.storageKey = 'modu-study-ink-edition-3';
+    this.framePending = false;
+    if (!this.context) { this.status.textContent = '이 브라우저에서는 필기장을 사용할 수 없어요.'; return; }
+    try {
+      const data = JSON.parse(localStorage.getItem(this.storageKey) || '{}');
+      if (data && typeof data === 'object' && !Array.isArray(data)) {
+        for (const [id, strokes] of Object.entries(data)) {
+          if (Array.isArray(strokes) && strokes.every(StudyPen.validStroke)) this.notes[id] = strokes;
+        }
+      }
+    } catch { /* 저장이 제한되어도 현재 화면에서는 필기할 수 있습니다. */ }
+    this.toolButtons.forEach(button => button.addEventListener('click', () => {
+      this.finishStroke(); this.tool = button.dataset.inkTool; this.updateTools();
+    }));
+    this.color.addEventListener('input', () => { this.finishStroke(); this.tool = 'pen'; this.updateTools(); });
+    this.undoButton.addEventListener('click', () => this.undo());
+    this.redoButton.addEventListener('click', () => this.redo());
+    this.clearButton.addEventListener('click', () => this.clear());
+    this.canvas.addEventListener('pointerdown', event => this.startStroke(event));
+    this.canvas.addEventListener('pointermove', event => this.moveStroke(event));
+    this.canvas.addEventListener('pointerup', event => this.endStroke(event));
+    this.canvas.addEventListener('pointercancel', event => this.endStroke(event, false));
+    this.canvas.addEventListener('lostpointercapture', event => this.endStroke(event, false));
+    this.canvas.addEventListener('contextmenu', event => event.preventDefault());
+    root.addEventListener('keydown', event => {
+      if (!(event.ctrlKey || event.metaKey) || event.target.matches('input, select')) return;
+      const key = event.key.toLowerCase();
+      if (key === 'z') { event.preventDefault(); event.shiftKey ? this.redo() : this.undo(); }
+      else if (key === 'y') { event.preventDefault(); this.redo(); }
+    });
+    if (typeof ResizeObserver !== 'undefined') { this.observer = new ResizeObserver(() => this.resize()); this.observer.observe(this.canvas); }
+    else window.addEventListener('resize', () => this.resize());
+    this.updateTools();
+  }
+  static validStroke(stroke) {
+    return stroke && ['pen','eraser'].includes(stroke.tool) && /^#[0-9a-f]{6}$/i.test(stroke.color) && Number.isFinite(stroke.width) && stroke.width > 0 && stroke.width <= 1000 && Array.isArray(stroke.points) && stroke.points.length > 0 && stroke.points.every(point => point && Number.isFinite(point.x) && point.x >= 0 && point.x <= 1000 && Number.isFinite(point.y) && point.y >= 0 && point.y <= 800 && Number.isFinite(point.pressure) && point.pressure >= 0.1 && point.pressure <= 1);
+  }
+  open(questionId) {
+    if (!this.context) return;
+    this.finishStroke();
+    this.questionId = questionId;
+    this.strokes = [...(this.notes[questionId] || [])];
+    this.undoStack = []; this.redoStack = [];
+    this.status.textContent = this.strokes.length ? '이 문제에 적었던 필기를 불러왔어요.' : '아래 공간에 직접 풀어보세요. 문제별로 자동 저장돼요.';
+    this.resize(); this.updateTools();
+  }
+  close() { this.finishStroke(); this.questionId = null; }
+  resize() {
+    if (!this.context) return;
+    const rect = this.canvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const ratio = Math.min(window.devicePixelRatio || 1, 3);
+    this.canvas.width = Math.round(rect.width * ratio);
+    this.canvas.height = Math.round(rect.height * ratio);
+    this.render();
+  }
+  point(event) {
+    const rect = this.canvas.getBoundingClientRect();
+    return {x:Math.max(0, Math.min(1000, (event.clientX - rect.left) / rect.width * 1000)), y:Math.max(0, Math.min(800, (event.clientY - rect.top) / rect.height * 800)), pressure:event.pointerType === 'pen' && event.pressure > 0 ? Math.max(0.1, Math.min(1,event.pressure)) : 0.5};
+  }
+  startStroke(event) {
+    if (!this.context || this.questionId === null || this.pointerId !== null || event.isPrimary === false || (event.pointerType === 'mouse' && event.button !== 0)) return;
+    event.preventDefault();
+    const eraser = this.tool === 'eraser' || (event.pointerType === 'pen' && (event.button === 5 || (event.buttons & 32)));
+    const width = eraser ? Math.max(18, Number(this.size.value) * 5) : Number(this.size.value);
+    this.activeStroke = {tool:eraser ? 'eraser' : 'pen', color:this.color.value, width:width * 1000 / this.canvas.getBoundingClientRect().width, points:[this.point(event)]};
+    this.pointerId = event.pointerId;
+    this.canvas.setPointerCapture(event.pointerId);
+    this.render();
+  }
+  moveStroke(event) {
+    if (event.pointerId !== this.pointerId || !this.activeStroke) return;
+    event.preventDefault();
+    const events = typeof event.getCoalescedEvents === 'function' ? event.getCoalescedEvents() : [];
+    for (const sample of events.length ? events : [event]) this.appendPoint(sample);
+    if (!this.framePending) {
+      this.framePending = true;
+      requestAnimationFrame(() => { this.framePending = false; this.render(); });
+    }
+  }
+  appendPoint(event) {
+    const next = this.point(event), last = this.activeStroke.points.at(-1);
+    if (Math.hypot(next.x-last.x, next.y-last.y) >= 0.3) this.activeStroke.points.push(next);
+  }
+  endStroke(event, includePoint = true) {
+    if (event.pointerId !== this.pointerId || !this.activeStroke) return;
+    if (includePoint) this.appendPoint(event);
+    this.finishStroke();
+  }
+  remember() { this.undoStack.push([...this.strokes]); if (this.undoStack.length > 50) this.undoStack.shift(); this.redoStack = []; }
+  finishStroke() {
+    if (!this.activeStroke) return;
+    this.remember(); this.strokes.push(this.activeStroke);
+    const pointerId = this.pointerId;
+    this.activeStroke = null; this.pointerId = null;
+    if (this.canvas.hasPointerCapture(pointerId)) this.canvas.releasePointerCapture(pointerId);
+    this.save(); this.render(); this.updateTools();
+  }
+  save() {
+    if (this.questionId === null) return;
+    if (this.strokes.length) this.notes[this.questionId] = [...this.strokes];
+    else delete this.notes[this.questionId];
+    try { localStorage.setItem(this.storageKey, JSON.stringify(this.notes)); this.status.textContent = '필기를 이 브라우저에 저장했어요.'; }
+    catch { this.status.textContent = '현재 화면에는 남아 있지만 브라우저에 저장하지 못했어요. 새로고침하면 사라질 수 있어요.'; }
+  }
+  undo() {
+    this.finishStroke(); if (!this.undoStack.length) return;
+    this.redoStack.push([...this.strokes]); this.strokes = this.undoStack.pop();
+    this.save(); this.render(); this.updateTools();
+  }
+  redo() {
+    this.finishStroke(); if (!this.redoStack.length) return;
+    this.undoStack.push([...this.strokes]); this.strokes = this.redoStack.pop();
+    this.save(); this.render(); this.updateTools();
+  }
+  clear() {
+    this.finishStroke(); if (!this.strokes.length) return;
+    this.remember(); this.strokes = []; this.save(); this.render(); this.updateTools();
+    this.status.textContent += ' 되돌리기로 전체 지우기를 취소할 수 있어요.';
+  }
+  updateTools() {
+    this.toolButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.inkTool === this.tool)));
+    this.canvas.dataset.tool = this.tool;
+    this.undoButton.disabled = !this.undoStack.length;
+    this.redoButton.disabled = !this.redoStack.length;
+    this.clearButton.disabled = !this.strokes.length;
+  }
+  render() {
+    if (!this.context) return;
+    const ctx = this.context;
+    ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,this.canvas.width,this.canvas.height);
+    ctx.setTransform(this.canvas.width / 1000,0,0,this.canvas.height / 800,0,0);
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    for (const stroke of this.activeStroke ? [...this.strokes,this.activeStroke] : this.strokes) {
+      ctx.globalCompositeOperation = stroke.tool === 'eraser' ? 'destination-out' : 'source-over';
+      ctx.strokeStyle = stroke.color; ctx.fillStyle = stroke.color;
+      const first = stroke.points[0];
+      const lineWidth = pressure => stroke.width * (stroke.tool === 'eraser' ? 1 : 0.5 + pressure);
+      ctx.beginPath(); ctx.arc(first.x,first.y,lineWidth(first.pressure)/2,0,Math.PI*2); ctx.fill();
+      for (let index=1;index<stroke.points.length;index++) {
+        const previous = stroke.points[index-1], point = stroke.points[index];
+        ctx.lineWidth = lineWidth((previous.pressure+point.pressure)/2);
+        ctx.beginPath(); ctx.moveTo(previous.x,previous.y); ctx.lineTo(point.x,point.y); ctx.stroke();
+      }
+    }
+    ctx.globalCompositeOperation = 'source-over';
+  }
+}
+
+// 서버와 설치 없이 실행하는 최소 버전입니다. 자료는 이 배열에서 수정합니다.
+// 2022 개정 교육과정의 고1 공통수학1·2 대단원 순서입니다.
+// 단원 참고: https://wdown.ebsi.co.kr/LMS/lmsx/EBS_Min_Achievement_Online_Guide_Common.pdf
+const mathUnits = {
+  '공통수학1':['다항식','방정식과 부등식','경우의 수','행렬'],
+  '공통수학2':['도형의 방정식','집합과 명제','함수와 그래프']
+};
+const high1Math = [
+  {id:'h1-poly-1',course:'공통수학1',chapter:'다항식',title:'다항식의 곱셈',unit:'다항식의 연산',question:'(x + 2)(x² − 2x + 4)를 전개한 결과는?',options:['x³ + 8','x³ − 8','x³ + 4x + 8','x³ − 4x + 8'],answer:0,explanation:'합의 세제곱 인수분해 공식 (a + b)(a² − ab + b²) = a³ + b³을 적용하면 x³ + 2³ = x³ + 8입니다.'},
+  {id:'h1-poly-2',course:'공통수학1',chapter:'다항식',title:'나머지정리 활용하기',unit:'항등식과 나머지정리',question:'다항식 P(x) = x³ − 2x + 1을 x − 2로 나눈 나머지는?',options:['3','4','5','6'],answer:2,explanation:'나머지정리에 따라 x − 2로 나눈 나머지는 P(2)입니다. P(2) = 8 − 4 + 1 = 5입니다.'},
+  {id:'h1-poly-3',course:'공통수학1',chapter:'다항식',title:'세제곱식의 인수분해',unit:'인수분해',question:'x³ − 8을 인수분해한 결과는?',options:['(x − 2)(x² − 2x + 4)','(x − 2)(x² + 2x + 4)','(x + 2)(x² − 2x + 4)','(x − 2)³'],answer:1,explanation:'a³ − b³ = (a − b)(a² + ab + b²)에 a = x, b = 2를 대입하면 (x − 2)(x² + 2x + 4)입니다.'},
+  {id:'h1-eq-1',course:'공통수학1',chapter:'방정식과 부등식',title:'복소수의 계산',unit:'복소수와 이차방정식',question:'허수단위 i에 대하여 (1 + i)(1 − i)의 값은?',options:['0','1','2','2i'],answer:2,explanation:'합차공식과 i² = −1을 이용하면 (1 + i)(1 − i) = 1 − i² = 1 − (−1) = 2입니다.'},
+  {id:'h1-eq-2',course:'공통수학1',chapter:'방정식과 부등식',title:'판별식과 실근의 개수',unit:'이차방정식 판별식',question:'이차방정식 x² − 4x + 5 = 0의 근을 판별식으로 판단하면?',options:['서로 다른 두 실근을 갖는다.','중근을 갖는다.','실근을 갖지 않는다.','모든 실수가 근이다.'],answer:2,explanation:'D = b² − 4ac = (−4)² − 4 × 1 × 5 = −4입니다. D < 0이므로 실근은 없고, 복소수 범위에서 서로 다른 두 허근을 갖습니다.'},
+  {id:'h1-eq-3',course:'공통수학1',chapter:'방정식과 부등식',title:'이차부등식의 해',unit:'여러 가지 부등식',question:'이차부등식 x² − 5x + 6 < 0의 해는?',options:['x < 2','x > 3','2 < x < 3','x < 2 또는 x > 3'],answer:2,explanation:'좌변을 인수분해하면 (x − 2)(x − 3)입니다. 두 인수의 부호가 서로 달라 곱이 음수가 되는 범위는 2 < x < 3입니다.'},
+  {id:'h1-count-1',course:'공통수학1',chapter:'경우의 수',title:'순열로 순서 정하기',unit:'순열',question:'서로 다른 학생 5명 중 회장 1명과 부회장 1명을 뽑는 경우의 수는? (겸임 불가)',options:['10','15','20','25'],answer:2,explanation:'회장을 뽑는 방법은 5가지이고, 남은 4명 중 부회장을 뽑는 방법은 4가지입니다. 곱의 법칙에 따라 5 × 4 = 20가지입니다.'},
+  {id:'h1-count-2',course:'공통수학1',chapter:'경우의 수',title:'조합으로 모둠 만들기',unit:'조합',question:'서로 다른 학생 5명 중 순서 없이 2명을 뽑는 경우의 수는?',options:['5','10','15','20'],answer:1,explanation:'순서를 고려한 5 × 4가지에서 같은 두 사람을 뽑은 경우가 2번씩 세어집니다. 따라서 ₅C₂ = (5 × 4) ÷ 2 = 10가지입니다.'},
+  {id:'h1-matrix-1',course:'공통수학1',chapter:'행렬',title:'행렬의 덧셈',unit:'행렬과 그 연산',question:'A = [[1, 2], [3, 4]], B = [[2, 4], [1, 0]]일 때 A + B의 (1, 2) 성분은? (안쪽 괄호는 각 행입니다.)',options:['3','4','5','6'],answer:3,explanation:'행렬의 덧셈은 같은 위치의 성분끼리 더합니다. 1행 2열의 성분은 2 + 4 = 6입니다.'},
+  {id:'h1-matrix-2',course:'공통수학1',chapter:'행렬',title:'행렬의 곱셈',unit:'행렬과 그 연산',question:'A = [[1, 2], [0, 1]], B = [[2, 1], [1, 3]]일 때 AB의 (1, 2) 성분은? (안쪽 괄호는 각 행입니다.)',options:['5','6','7','8'],answer:2,explanation:'AB의 1행 2열은 A의 1행 [1, 2]와 B의 2열 [1, 3]의 대응 성분을 곱해 더합니다. 1 × 1 + 2 × 3 = 7입니다.'},
+  {id:'h1-geo-1',course:'공통수학2',chapter:'도형의 방정식',title:'점과 직선 사이의 거리',unit:'직선의 방정식',question:'원점 (0, 0)과 직선 3x + 4y − 10 = 0 사이의 거리는?',options:['1','2','5','10'],answer:1,explanation:'점 (x₀, y₀)과 직선 ax + by + c = 0 사이의 거리는 |ax₀ + by₀ + c| / √(a² + b²)입니다. 따라서 |−10| / √25 = 2입니다.'},
+  {id:'h1-geo-2',course:'공통수학2',chapter:'도형의 방정식',title:'원의 중심과 반지름',unit:'원의 방정식',question:'원 (x − 2)² + (y + 1)² = 9의 중심과 반지름은?',options:['중심 (2, −1), 반지름 3','중심 (−2, 1), 반지름 3','중심 (2, −1), 반지름 9','중심 (−2, 1), 반지름 9'],answer:0,explanation:'원의 표준형은 (x − a)² + (y − b)² = r²입니다. a = 2, b = −1, r² = 9이므로 중심은 (2, −1), 반지름은 3입니다.'},
+  {id:'h1-geo-3',course:'공통수학2',chapter:'도형의 방정식',title:'도형의 평행이동',unit:'도형의 이동',question:'직선 y = 2x + 1을 x축 방향으로 1만큼, y축 방향으로 3만큼 평행이동한 직선은?',options:['y = 2x + 2','y = 2x + 4','y = 2x − 2','y = 2x + 6'],answer:0,explanation:'원래 식의 x를 x − 1로, y를 y − 3으로 바꾸면 y − 3 = 2(x − 1) + 1입니다. 정리하면 y = 2x + 2입니다.'},
+  {id:'h1-set-1',course:'공통수학2',chapter:'집합과 명제',title:'집합의 연산',unit:'집합',question:'A = {1, 2, 3}, B = {2, 3, 4}일 때 (A ∪ B) − (A ∩ B)는?',options:['{2, 3}','{1, 4}','{1, 2, 3, 4}','공집합'],answer:1,explanation:'합집합은 {1, 2, 3, 4}, 교집합은 {2, 3}입니다. 합집합에서 교집합의 원소를 빼면 {1, 4}가 남습니다.'},
+  {id:'h1-set-2',course:'공통수학2',chapter:'집합과 명제',title:'명제의 대우',unit:'명제',question:'명제 ‘정수 n이 4의 배수이면 n은 짝수이다’의 대우는?',options:['n이 짝수이면 n은 4의 배수이다.','n이 4의 배수가 아니면 n은 홀수이다.','n이 홀수이면 n은 4의 배수가 아니다.','n이 짝수이면 n은 4의 배수가 아니다.'],answer:2,explanation:'p이면 q이다의 대우는 q가 아니면 p가 아니다입니다. 정수에서 짝수가 아니라는 것은 홀수라는 뜻이므로, ‘n이 홀수이면 n은 4의 배수가 아니다’가 대우입니다.'},
+  {id:'h1-set-3',course:'공통수학2',chapter:'집합과 명제',title:'필요조건과 충분조건',unit:'명제 조건',question:'실수 x에 대해 p: x = 2, q: x² = 4라 하자. p는 q이기 위한 어떤 조건인가?',options:['필요충분조건','필요조건이지만 충분조건은 아니다.','충분조건이지만 필요조건은 아니다.','필요조건도 충분조건도 아니다.'],answer:2,explanation:'x = 2이면 반드시 x² = 4이므로 p는 q의 충분조건입니다. 그러나 x² = 4일 때 x = −2도 가능하므로 p는 q의 필요조건은 아닙니다.'},
+  {id:'h1-func-1',course:'공통수학2',chapter:'함수와 그래프',title:'합성함수의 값',unit:'함수 합성함수',question:'f(x) = 2x + 1, g(x) = x²일 때 (f ∘ g)(2)의 값은?',options:['5','8','9','25'],answer:2,explanation:'(f ∘ g)(2) = f(g(2))입니다. g(2) = 4이므로 f(4) = 2 × 4 + 1 = 9입니다.'},
+  {id:'h1-func-2',course:'공통수학2',chapter:'함수와 그래프',title:'역함수 구하기',unit:'함수 역함수',question:'실수 전체에서 정의된 f(x) = 3x − 2의 역함수 f⁻¹(x)는?',options:['(x − 2) / 3','(x + 2) / 3','3x + 2','1 / (3x − 2)'],answer:1,explanation:'y = 3x − 2에서 x와 y를 바꾸면 x = 3y − 2입니다. y에 대해 정리하면 y = (x + 2) / 3입니다.'},
+  {id:'h1-func-3',course:'공통수학2',chapter:'함수와 그래프',title:'유리함수의 점근선',unit:'유리함수',question:'유리함수 y = 1 / (x − 2) + 3의 두 점근선은?',options:['x = −2, y = 3','x = 2, y = −3','x = 2, y = 3','x = −2, y = −3'],answer:2,explanation:'y = a / (x − p) + q의 점근선은 x = p, y = q입니다. 따라서 x = 2와 y = 3입니다.'},
+  {id:'h1-func-4',course:'공통수학2',chapter:'함수와 그래프',title:'무리함수의 정의역',unit:'무리함수',question:'무리함수 y = √(2x − 6)의 정의역은?',options:['x ≥ 0','x ≥ 3','x ≤ 3','모든 실수'],answer:1,explanation:'실수 범위에서 제곱근 안의 값은 0 이상이어야 합니다. 2x − 6 ≥ 0을 풀면 x ≥ 3입니다.'}
+].map((q,index) => ({...q,grade:'고1',subject:'수학',difficulty:[0,3,4,8,11,13,16,19].includes(index) ? '기초' : '보통',description:`${q.course} · ${q.chapter}에서 ${q.unit}을 연습해보세요.`}));
+const questions = [...high1Math, ...advancedHigh1Math,
+  { id:'k1', grade:'고1', subject:'국어', title:'시 속에 담긴 표현 알아보기', unit:'문학 비유', difficulty:'기초', description:'직유법과 은유법을 구별하는 연습을 해보세요.', question:'다음 중 직유법을 사용한 문장은?', options:['내 마음은 호수다.','그의 눈은 별처럼 빛났다.','바람이 내게 속삭였다.','파도가 화를 냈다.'], answer:1, explanation:'직유법은 ‘처럼’, ‘같이’ 등을 사용해 대상을 직접 비교합니다. ‘별처럼’이 쓰인 두 번째 문장이 정답입니다.' },
+  { id:'e1', grade:'고1', subject:'영어', title:'영어 문장의 기본, 주어와 동사', unit:'문법 현재시제', difficulty:'기초', description:'주어에 맞는 동사의 형태를 골라보세요.', question:'빈칸에 알맞은 말은? She ___ to school every day.', options:['go','going','goes','gone'], answer:2, explanation:'주어 She는 3인칭 단수이고, every day는 반복되는 일상을 나타냅니다. 현재시제에서는 동사 go에 -es를 붙인 goes가 알맞습니다.' },
+  { id:'s1', grade:'고1', subject:'과학', title:'원자의 구조 한눈에 이해하기', unit:'통합과학 원자', difficulty:'기초', description:'원자를 구성하는 입자의 전하를 확인해보세요.', question:'원자를 구성하는 입자 중 음전하를 띠는 것은?', options:['양성자','중성자','전자','원자핵'], answer:2, explanation:'전자는 음전하, 양성자는 양전하를 띱니다. 중성자는 전하를 띠지 않으며, 원자핵은 양성자와 중성자로 이루어져 있습니다.' },
+  { id:'m2', grade:'고2', subject:'수학', title:'지수와 로그의 첫걸음', unit:'지수 로그', difficulty:'기초', description:'로그의 정의를 이용해 값을 구해보세요.', question:'log₂ 8의 값은?', options:['2','3','4','8'], answer:1, explanation:'log₂ 8은 2를 몇 번 거듭제곱하면 8이 되는지 묻습니다. 2³ = 8이므로 정답은 3입니다.' },
+  { id:'k2', grade:'고2', subject:'국어', title:'글의 논증 방식 구분하기', unit:'독서 논증', difficulty:'보통', description:'사례에서 결론을 이끌어내는 방식을 배워보세요.', question:'여러 개별 사례를 관찰한 뒤 일반적인 결론을 이끌어내는 논증 방식은?', options:['연역','귀납','반어','역설'], answer:1, explanation:'귀납은 개별적이고 구체적인 사례에서 일반적인 결론을 이끌어내는 방식입니다. 연역은 일반적인 원리에서 개별 결론을 이끌어냅니다.' },
+  { id:'e2', grade:'고2', subject:'영어', title:'관계대명사로 문장 연결하기', unit:'문법 관계대명사', difficulty:'보통', description:'사람을 설명하는 관계대명사를 골라보세요.', question:'빈칸에 알맞은 말은? The boy ___ lives next door is my friend.', options:['which','who','what','where'], answer:1, explanation:'선행사 The boy는 사람이고, 빈칸은 관계절에서 주어 역할을 합니다. 따라서 주격 관계대명사 who가 알맞습니다.' },
+  { id:'s2', grade:'고2', subject:'과학', title:'힘과 가속도의 관계', unit:'물리학 운동 뉴턴', difficulty:'보통', description:'뉴턴의 운동 법칙을 간단한 계산에 적용해보세요.', question:'질량 2 kg인 물체에 6 N의 알짜힘이 작용할 때 가속도의 크기는?', options:['2 m/s²','3 m/s²','6 m/s²','12 m/s²'], answer:1, explanation:'뉴턴의 운동 제2법칙 F = ma에서 a = F/m입니다. 6 ÷ 2 = 3이므로 가속도는 3 m/s²입니다.' },
+  { id:'m3', grade:'고3', subject:'수학', title:'다항함수 미분 연습', unit:'미분 도함수', difficulty:'보통', description:'도함수를 이용해 한 점에서의 기울기를 구해보세요.', question:'f(x) = x³일 때 f′(2)의 값은?', options:['4','6','8','12'], answer:3, explanation:'f(x) = x³을 미분하면 f′(x) = 3x²입니다. x = 2를 대입하면 3 × 4 = 12입니다.' },
+  { id:'k3', grade:'고3', subject:'국어', title:'수능 국어, 문학 표현 점검', unit:'문학 역설', difficulty:'보통', description:'모순된 표현에 담긴 의미를 생각해보세요.', question:'‘찬란한 슬픔’처럼 겉으로 모순되어 보이는 표현으로 의미를 강조하는 표현법은?', options:['직유법','열거법','역설법','의인법'], answer:2, explanation:'역설법은 겉으로 모순되어 보이는 표현에 의미나 진실을 담는 방식입니다. ‘찬란함’과 ‘슬픔’의 결합은 역설적 표현의 예입니다.' },
+  { id:'e3', grade:'고3', subject:'영어', title:'가정법 과거 핵심 확인', unit:'문법 가정법', difficulty:'보통', description:'현재 사실과 다른 상황을 표현하는 문장을 완성해보세요.', question:'빈칸에 알맞은 말은? If I were you, I ___ take a break.', options:['will','would','am','have'], answer:1, explanation:'현재 사실과 반대되는 상황을 가정하는 가정법 과거는 ‘If + 주어 + 과거형, 주어 + would + 동사원형’으로 표현합니다.' },
+  { id:'s3', grade:'고3', subject:'과학', title:'유전의 기본, 확률로 이해하기', unit:'생명과학 유전', difficulty:'보통', description:'대립유전자 조합으로 유전자형의 확률을 구해보세요.', question:'단일 유전자 유전에서 Aa × Aa 교배로 태어나는 자손의 유전자형이 aa일 확률은?', options:['0%','25%','50%','100%'], answer:1, explanation:'가능한 유전자 조합은 AA, Aa, Aa, aa입니다. 네 조합 중 aa는 하나이므로 확률은 1/4, 즉 25%입니다.' }
+].map(q => ({...q, type:'quiz', source:q.source || '모두의 공부방 · 직접 작성 예제'}));
+
+const resources = [...questions, {id:'ebs-high1-past-papers', grade:'고1', subject:'수학', title:'고1 학력평가 실제 기출문제', unit:'모의고사 기출 학력평가 문제 정답 해설', difficulty:'전체', description:'EBSi 공식 기출문제 자료실에서 시행 연도·월·수학을 선택하세요. 시험별 출제 범위를 확인하고, 필요한 경우 로그인해 이용하세요.', type:'external', source:'EBSi · 고1 기출문제 자료실', url:'https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100'}, ...['고1','고2','고3'].map((grade,index) => ({ id:`ebs${index+1}`, grade, subject:'전체', title:`${grade} 무료 강의는 EBSi에서`, unit:'강의 문제집 수능 내신 시험 범위', difficulty:'전체', description:'EBSi 공식 사이트에서 필요한 과목의 강의와 학습 자료를 찾아보세요. 일부 서비스는 로그인이 필요합니다.', type:'external', source:'EBSi · 공식 사이트 안내', url:'https://www.ebsi.co.kr/' }))];
+const $ = selector => document.querySelector(selector);
+const studyPen = new StudyPen($('#digital-pen'));
+const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const storageKey = 'modu-study-room-edition-3';
+let saved = [], history = [], storageAvailable = true;
+try {
+  const stored = JSON.parse(localStorage.getItem(storageKey) || '{}');
+  if (Array.isArray(stored?.saved)) saved = [...new Set(stored.saved.filter(id => resources.some(r => r.id === id)))];
+  if (Array.isArray(stored?.history)) history = stored.history.filter(h => h && questions.some(q => q.id === h.id) && typeof h.correct === 'boolean' && typeof h.date === 'string' && Number.isFinite(Date.parse(h.date))).slice(-1000);
+} catch { storageAvailable = false; }
+let view = 'all', grade = '고1', subject = '수학', course = '전체', chapter = '전체', activeQuiz = null, firstVisibleQuizId = null, lastQuizTrigger = null, toastTimer;
+
+function persist() {
+  try { localStorage.setItem(storageKey, JSON.stringify({saved, history})); storageAvailable = true; }
+  catch { storageAvailable = false; }
+  $('#storage-warning').hidden = storageAvailable;
+}
+function toast(message) {
+  $('#toast').textContent = message; $('#toast').hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { $('#toast').hidden = true; }, 2500);
+}
+function renderChips(selector, values, selected, onSelect) {
+  const container = $(selector); container.replaceChildren();
+  values.forEach(value => {
+    const button = document.createElement('button'); button.type = 'button'; button.textContent = value;
+    button.className = `chip${value === selected ? ' active' : ''}`;
+    button.setAttribute('aria-pressed', String(value === selected));
+    button.addEventListener('click', () => { onSelect(value); }); container.append(button);
+  });
+}
+function renderFilters() {
+  renderChips('#grade-filters', ['전체','고1','고2','고3'], grade, value => { grade = value; course = chapter = '전체'; renderFilters(); render(); });
+  renderChips('#subject-filters', ['전체','국어','수학','영어','과학'], subject, value => { subject = value; course = chapter = '전체'; renderFilters(); render(); });
+  $('#math-filters').hidden = !(grade === '고1' && subject === '수학');
+  $('#course').value = course;
+  const chapters = course === '전체' ? Object.values(mathUnits).flat() : mathUnits[course];
+  $('#chapter').innerHTML = '<option value="전체">모든 단원</option>' + chapters.map(unit => `<option value="${unit}">${unit}</option>`).join('');
+  $('#chapter').value = chapter;
+}
+function card(resource) {
+  const isSaved = saved.includes(resource.id), external = resource.type === 'external';
+  return `<article class="resource-card"><div class="card-top"><span class="type-label ${external ? 'external' : resource.style ? 'exam-type' : ''}">${external ? '무료 학습 사이트' : resource.style || '문제 · 해설'}</span><button type="button" class="save-button" data-save="${resource.id}" aria-pressed="${isSaved}" aria-label="${escapeHTML(resource.title)} ${isSaved ? '저장 취소' : '저장'}">${isSaved ? '♥ 저장됨' : '♡ 저장'}</button></div>${resource.course ? `<p class="unit-label">${resource.course} · ${resource.chapter}</p>` : ''}<h3>${escapeHTML(resource.title)}</h3><p class="description">${escapeHTML(resource.description)}</p><div class="tags"><span class="tag">${resource.grade}</span><span class="tag">${resource.subject === '전체' ? '모든 과목' : resource.subject}</span><span class="tag ${resource.difficulty === '고난도' ? 'difficulty-hard' : resource.difficulty === '심화' ? 'difficulty-advanced' : ''}">${resource.difficulty === '전체' ? '난이도별 검색' : resource.difficulty}</span></div><p class="source">출처 · ${escapeHTML(resource.source)}</p>${external ? `<a class="card-action" href="${resource.url}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(resource.title)} 새 탭에서 열기">${resource.id === 'ebs-high1-past-papers' ? 'EBSi 실제 기출 보기' : 'EBSi에서 자료 찾기'}</a>` : `<button type="button" class="card-action" data-quiz="${resource.id}">✎ 펜으로 풀기</button>`}</article>`;
+}
+function render() {
+  const isHistory = view === 'history';
+  firstVisibleQuizId = null;
+  $('#challenge-section').hidden = view !== 'all' || !['전체','고1'].includes(grade) || !['전체','수학'].includes(subject);
+  $('#saved-count').textContent = saved.length;
+  $('#section-title').textContent = ({all:'어떤 공부를 해볼까요?', saved:'다시 만나고 싶은 공부', history:'차곡차곡 쌓인 나의 공부'})[view];
+  $('#section-kicker').textContent = ({all:'나의 속도로, 차근차근', saved:'내 공부방', history:'작은 노력이 모이는 곳'})[view];
+  document.querySelectorAll('[data-view]').forEach(button => { const active = button.dataset.view === view; button.classList.toggle('active', active); button.setAttribute('aria-pressed', String(active)); });
+  $('#study-filters').hidden = isHistory; $('#reset-filters').hidden = isHistory;
+  $('#history-summary').hidden = !isHistory; $('#history-list').hidden = !isHistory;
+  $('#resources').hidden = isHistory; $('#storage-warning').hidden = storageAvailable;
+  if (isHistory) {
+    const correct = history.filter(h => h.correct).length;
+    const days = new Set(history.map(h => new Date(h.date).toLocaleDateString('ko-KR'))).size;
+    $('#history-summary').innerHTML = `<div class="stat"><span>풀이 횟수</span><strong>${history.length}회</strong></div><div class="stat"><span>정답률</span><strong>${history.length ? Math.round(correct / history.length * 100) : 0}%</strong></div><div class="stat"><span>공부한 날</span><strong>${days}일</strong></div>`;
+    $('#result-count').textContent = `최근 공부 기록 ${history.length}개`;
+    $('#history-list').innerHTML = [...history].reverse().map(h => { const q = questions.find(q => q.id === h.id); return `<article class="history-row"><div><h3>${escapeHTML(q.title)}</h3><p>${q.grade} · ${q.subject} · ${new Date(h.date).toLocaleString('ko-KR')}</p></div><span class="result-badge ${h.correct ? 'correct' : 'incorrect'}">${h.correct ? '정답' : '다시 복습'}</span></article>`; }).join('');
+    showEmpty(history.length === 0, '아직 공부 기록이 없어요', '첫 문제를 풀면 여기에 공부 기록이 쌓여요.'); return;
+  }
+  const words = $('#search').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const difficulty = $('#difficulty').value;
+  const filtered = resources.filter(r => (view !== 'saved' || saved.includes(r.id)) && (grade === '전체' || r.grade === grade) && (subject === '전체' || r.subject === subject || r.subject === '전체') && (course === '전체' || r.course === course) && (chapter === '전체' || r.chapter === chapter) && (difficulty === 'all' || r.difficulty === difficulty || r.difficulty === '전체') && words.every(word => `${r.title} ${r.unit} ${r.course || ''} ${r.chapter || ''} ${r.style || ''} ${r.description} ${r.subject} ${r.grade} ${r.source} ${r.type === 'quiz' ? '문제집 문제 예제 해설 시험 범위' : ''}`.toLowerCase().includes(word)));
+  // 고1 수학은 교육과정 단원 순서, 나머지는 기존 자료 순서로 표시합니다.
+  const unitOrder = Object.values(mathUnits).flat();
+  const unitRank = r => r.grade === '고1' && r.subject === '수학' && r.chapter ? unitOrder.indexOf(r.chapter) : unitOrder.length;
+  filtered.sort((a,b) => (a.type === 'external') - (b.type === 'external') || unitRank(a) - unitRank(b));
+  firstVisibleQuizId = filtered.find(resource => resource.type === 'quiz')?.id || null;
+  $('#result-count').innerHTML = `${view === 'saved' ? '저장한 자료' : '추천 자료'} <strong>${filtered.length}</strong>개`;
+  $('#resources').innerHTML = filtered.map(card).join('');
+  showEmpty(filtered.length === 0, view === 'saved' && saved.length === 0 ? '내 공부방을 채워보세요' : '자료를 찾지 못했어요', view === 'saved' && saved.length === 0 ? '자료의 저장 버튼을 누르면 이곳에서 다시 볼 수 있어요.' : '다른 검색어를 입력하거나 학년·과목 선택을 바꿔보세요.');
+}
+function showEmpty(visible,title,description) { $('#empty').hidden = !visible; $('#empty-title').textContent = title; $('#empty-description').textContent = description; }
+function resetFilters() { grade = '전체'; subject = '전체'; course = chapter = '전체'; $('#search').value = ''; $('#difficulty').value = 'all'; renderFilters(); render(); }
+function changeView(next) { view = next; resetFilters(); }
+function openQuiz(questionId, trigger) {
+  const question = questions.find(q => q.id === questionId);
+  if (!question) return;
+  lastQuizTrigger = trigger; activeQuiz = question;
+  $('#quiz-meta').textContent = [question.grade, question.course || question.subject, question.chapter, question.unit, question.difficulty, question.minutes ? `권장 ${question.minutes}분` : ''].filter(Boolean).join(' · ');
+  $('#quiz-source').textContent = `출처: ${question.source}${question.style ? ' · 실제 기출이 아닌 창작 문제입니다.' : ''}`;
+  $('#quiz-title').textContent = question.question;
+  $('#quiz-options').innerHTML = '<legend class="sr-only">정답을 선택하세요</legend>' + question.options.map((option,index) => `<label class="option"><input type="radio" name="answer" value="${index}" required><span>${escapeHTML(option)}</span></label>`).join('');
+  $('#answer-result').hidden = true; $('#check-answer').disabled = false; $('#check-answer').textContent = '정답 확인하기';
+  $('#quiz-dialog').showModal(); studyPen.open(question.id);
+  $('#ink-canvas').focus({preventScroll:true});
+  $('#digital-pen').scrollIntoView({block:'nearest'});
+}
+
+$('#open-pen').addEventListener('click', event => openQuiz(firstVisibleQuizId || questions[0].id, event.currentTarget));
+document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => { changeView(button.dataset.view); $('#study').scrollIntoView({behavior:'smooth'}); }));
+$('#search-form').addEventListener('submit', event => { event.preventDefault(); render(); });
+$('#search').addEventListener('input', render);
+$('#difficulty').addEventListener('change', render);
+$('#show-hard').addEventListener('click', () => { view = 'all'; grade = '고1'; subject = '수학'; course = chapter = '전체'; $('#search').value = ''; $('#difficulty').value = '고난도'; renderFilters(); render(); });
+$('#course').addEventListener('change', () => { course = $('#course').value; chapter = '전체'; renderFilters(); render(); });
+$('#chapter').addEventListener('change', () => { chapter = $('#chapter').value; render(); });
+$('#reset-filters').addEventListener('click', resetFilters);
+$('#empty-action').addEventListener('click', () => changeView('all'));
+$('#resources').addEventListener('click', event => {
+  const saveButton = event.target.closest('[data-save]');
+  if (saveButton) {
+    const id = saveButton.dataset.save, removing = saved.includes(id);
+    saved = removing ? saved.filter(item => item !== id) : [...saved, id]; persist(); render();
+    document.querySelector(`[data-save="${id}"]`)?.focus();
+    toast(storageAvailable ? (removing ? '내 공부방에서 꺼냈어요.' : '내 공부방에 저장했어요.') : '현재 화면에만 반영했어요. 브라우저 저장 공간을 확인해주세요.'); return;
+  }
+  const quizButton = event.target.closest('[data-quiz]');
+  if (quizButton) openQuiz(quizButton.dataset.quiz, quizButton);
+});
+$('#quiz-form').addEventListener('submit', event => {
+  event.preventDefault(); if (!activeQuiz || $('#check-answer').disabled) return;
+  const selected = new FormData(event.currentTarget).get('answer'); if (selected === null) return;
+  const correct = Number(selected) === activeQuiz.answer;
+  history.push({id:activeQuiz.id, correct, date:new Date().toISOString()}); history = history.slice(-1000); persist();
+  const result = $('#answer-result'); result.className = `answer-result ${correct ? 'correct' : 'incorrect'}`;
+  result.innerHTML = `<strong>${correct ? '정답이에요! 잘했어요.' : '괜찮아요, 해설을 함께 살펴봐요.'}</strong><p>정답: ${escapeHTML(activeQuiz.options[activeQuiz.answer])}</p><p>${escapeHTML(activeQuiz.explanation)}</p>${activeQuiz.steps ? `<ol class="solution-steps">${activeQuiz.steps.map(step => `<li>${escapeHTML(step)}</li>`).join('')}</ol>` : ''}${activeQuiz.pitfall ? `<p class="solution-pitfall"><b>실수 주의</b> ${escapeHTML(activeQuiz.pitfall)}</p>` : ''}${storageAvailable ? '' : '<p>브라우저에 기록을 저장하지 못했어요.</p>'}`; result.hidden = false;
+  $('#quiz-options').querySelectorAll('input').forEach(input => { input.disabled = true; });
+  $('#check-answer').disabled = true; $('#check-answer').textContent = '풀이 완료'; render();
+});
+$('#close-dialog').addEventListener('click', () => $('#quiz-dialog').close());
+$('#quiz-dialog').addEventListener('close', () => { studyPen.close(); activeQuiz = null; if (lastQuizTrigger?.isConnected) lastQuizTrigger.focus(); else $('#section-title').focus(); });
+renderFilters(); render();
+
+
+</script>
+</body>
+</html>
